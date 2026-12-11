@@ -29,9 +29,9 @@ To become an industry-ready **Junior GenAI Engineer / AI Application Developer**
 - [x] Day 04 – Python Strings
 - [x] Day 05 – Lists, Tuples, Sets and Dictionaries
 - [x] Day 06 – Functions
-- [ ] Day 07 – Object-Oriented Programming
-- [ ] Day 08 – Exceptions, Modules and File Handling
-- [ ] Day 09 – Python Problem Solving
+- [x] Day 07 – Object-Oriented Programming
+- [x] Day 08 – Exceptions, Modules and File Handling
+- [x] Day 09 – Python Problem Solving
 - [ ] Day 10 – Git, GitHub, Debugging and Revision
 
 ### Phase 2: SQL, APIs and Backend (Days 11–15)
